@@ -13,33 +13,36 @@ startup
         Tuple.Create("[INV-TODO] P.A.D HACKED", "howard/bedroom/02", "cfield/well_room/04", (string[])null),
         
         // nightmares
-        Tuple.Create("??? Nightmare 1 - Start", "?", "??", (string[])null),
+        Tuple.Create("Nightmare 1 - Start", "", "howard/bedroom/04", new[] { "cfield/well_room/04" },
         Tuple.Create("Nightmare 1 - Done", "howard/hall/01", "hospital", (string[])null),
         
-        Tuple.Create("??? Nightmare 2 - Start", "howard/bedroom/04", "howard/bedroom/04", (string[])null),
+        Tuple.Create("Nightmare 2 - Start", "howard/bedroom/02", "cfield/well_room/04", (string[])null),
         Tuple.Create("Nightmare 2 - Done", "beneath_the_well/interior/11/cls/recess/inside", "howard/bedroom/04", (string[])null),
         
         Tuple.Create("Nightmare 3 - Start", "", "eclipse_dream", (string[])null),
         Tuple.Create("Nightmare 3 - Done", "eclipse_dream", "howard/bedroom/04", (string[])null),
         
 
-        Tuple.Create("??? Nightmare 4 - Start - TO CHECK", "", "mushroomcult_cave/01", (string[])null),
+        Tuple.Create("Nightmare 4 - Start", "", "mushroomcult_cave/01", (string[])null),
         Tuple.Create("Nightmare 4 - Done", "mushroomcult_cave/03", "howard/bedroom/04", (string[])null),
 
-        Tuple.Create("Nightmare 5 - Start", "cfield/dining_room/05", "wall_of_sleep/hall/01", (string[])null),
+        Tuple.Create("Nightmare 5 - Start", "cfield/dining_room/01", "wall_of_sleep/hall/01", (string[])null),
         Tuple.Create("Nightmare 5 - Done", "", "howard/bedroom/04", new[] { "wall_of_sleep/nemesis/01", "wall_of_sleep/nemesis/02" }),
         
         // map
         Tuple.Create("Loath Nolder's Office", "intros", "loath_nolder/01", (string[])null),
         Tuple.Create("Clark Field's Residence", "intros", "cfield/entrance/01", (string[])null),
+
         Tuple.Create("Ivar Bergen's Cabin", "intros", "ibergen/outside/01", (string[])null),
+        Tuple.Create("Ivar's Secret Basement", "ibergen/indoor/bedroom/02/trapdoor", "ibergen/galleries/entrance/01", (string[])null),
+
         Tuple.Create("Edward Braunbell's Mansion", "intros", "ebraunbell/garden/01", (string[])null),
-        Tuple.Create("The Cemetery", "intros", "unknown_building/entrance/01", (string[])null),
-        Tuple.Create("The Cemetery well - Start", "unknown_building/crypts/final_chamber/04", "beneath_the_well/interior/02", (string[])null),
         
-        Tuple.Create("Ivar Bergen's Cabin basement", "cfield/dining_room/01", "wall_of_sleep/hall/01", (string[])null),
         Tuple.Create("Edward Braunbell's Mansion basement - Start", "ebraunbell/hall/05", "ebraunbell/galleries/01", (string[])null),
         Tuple.Create("Edward Braunbell's Mansion basement - Done", "ebraunbell/cave/01", "ebraunbell/hall/02", new[] { "ebraunbell/galleries/01" }),
+
+        Tuple.Create("The Cemetery", "intros", "unknown_building/entrance/01", (string[])null),
+        Tuple.Create("The Cemetery well - Start", "unknown_building/crypts/final_chamber/04", "beneath_the_well/interior/02", (string[])null),
         Tuple.Create("The Cemetery church - Start", "unknown_building/north_part/02", "unknown_building/north_building/01", (string[])null),
         Tuple.Create("The Cemetery church - Done", "unknown_building/north_building/01", "unknown_building/north_part/02", (string[])null),
 
