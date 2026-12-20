@@ -10,10 +10,10 @@ startup
         // items
         Tuple.Create("[INV-TODO] On basement key pickup", "cfield/bedroom/02/table", "cfield/bedroom/02", (string[])null),
         Tuple.Create("[INV-TODO] P.A.D GET", "cfield/well_room/07", "cfield/well_room/06", (string[])null),
-        Tuple.Create("[INV-TODO] P.A.D HACKED", "howard/bedroom/02", "cfield/well_room/04", (string[])null),
+        // Tuple.Create("[INV-TODO] P.A.D HACKED", "howard/bedroom/02", "cfield/well_room/04", (string[])null),
         
         // nightmares
-        Tuple.Create("Nightmare 1 - Start", "", "howard/bedroom/04", new[] { "cfield/well_room/04" },
+        Tuple.Create("Nightmare 1 - Start", "", "howard/bedroom/04", new[] { "cfield/well_room/04" }),
         Tuple.Create("Nightmare 1 - Done", "howard/hall/01", "hospital", (string[])null),
         
         Tuple.Create("Nightmare 2 - Start", "howard/bedroom/02", "cfield/well_room/04", (string[])null),
